@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Résumé for Carson Crookston, a Brigham Young University pre-business student.">
+  <title>Carson Crookston | Résumé</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172b3a;
+      --muted: #526574;
+      --accent: #176b63;
+      --accent-light: #e9f3f1;
+      --line: #d9e2e7;
+      --paper: #ffffff;
+      --canvas: #f2f5f6;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: Inter, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+    }
+
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:hover { color: #104b46; }
+    a:focus-visible { outline: 3px solid #e1a83a; outline-offset: 3px; }
+
+    .page { width: min(100% - 2rem, 960px); margin: 2.5rem auto; }
+
+    .resume {
+      overflow: hidden;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: 0 12px 36px rgb(23 43 58 / 8%);
+    }
+
+    .masthead {
+      padding: clamp(2rem, 6vw, 4rem);
+      color: #fff;
+      background: #18394a;
+      border-bottom: 5px solid #64aa9d;
+    }
+
+    .eyebrow {
+      margin: 0 0 .45rem;
+      color: #b9ded7;
+      font-size: .76rem;
+      font-weight: 750;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.3rem, 7vw, 3.55rem);
+      letter-spacing: -.045em;
+      line-height: 1.1;
+    }
+
+    .headline { margin: .75rem 0 0; color: #e5eff2; font-size: 1.12rem; }
+
+    .intro {
+      max-width: 680px;
+      margin: 1.25rem 0 0;
+      color: #e5eff2;
+    }
+
+    .resume-nav { display: flex; justify-content: flex-end; margin: -.4rem 0 1.25rem; }
+    .resume-nav a {
+      padding: .5rem .85rem;
+      color: #fff;
+      border: 1px solid rgb(255 255 255 / 55%);
+      border-radius: 6px;
+      font-size: .9rem;
+      font-weight: 650;
+      text-decoration: none;
+    }
+    .resume-nav a:hover { color: #18394a; background: #fff; }
+
+    .content {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 245px;
+      gap: clamp(2rem, 5vw, 4rem);
+      padding: clamp(1.5rem, 5vw, 3.25rem);
+    }
+
+    section + section { margin-top: 2.35rem; }
+
+    h2 {
+      display: flex;
+      align-items: center;
+      gap: .7rem;
+      margin: 0 0 1.15rem;
+      color: var(--ink);
+      font-size: .96rem;
+      font-weight: 800;
+      letter-spacing: .11em;
+      text-transform: uppercase;
+    }
+
+    h2::after { height: 1px; flex: 1; background: var(--line); content: ""; }
+
+    .entry { margin-bottom: 1.55rem; }
+    .entry:last-child { margin-bottom: 0; }
+
+    .entry-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: .5rem 1rem;
+      flex-wrap: wrap;
+    }
+
+    h3 { margin: 0; font-size: 1.08rem; line-height: 1.35; }
+    .date { color: var(--muted); font-size: .9rem; font-weight: 650; }
+    .organization { margin: .18rem 0 .45rem; color: var(--accent); font-weight: 650; }
+    p { margin: .45rem 0; }
+    ul { margin: .5rem 0 0; padding-left: 1.2rem; }
+    li { margin: .28rem 0; padding-left: .15rem; }
+
+    .sidebar {
+      padding-left: 1.6rem;
+      border-left: 1px solid var(--line);
+    }
+
+    .sidebar section + section { margin-top: 2rem; }
+    .sidebar h2 { font-size: .84rem; }
+    .skill-list { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; }
+    .skill-list li {
+      margin: 0;
+      padding: .35rem .65rem;
+      color: #194e49;
+      background: var(--accent-light);
+      border: 1px solid #d3e8e3;
+      border-radius: 999px;
+      font-size: .86rem;
+      line-height: 1.35;
+    }
+
+    .note { padding: .9rem 1rem; background: #f5f8f8; border-left: 3px solid #64aa9d; border-radius: 0 6px 6px 0; color: var(--muted); font-size: .9rem; }
+
+    .footer {
+      padding: 1rem clamp(1.5rem, 5vw, 3.25rem) 1.5rem;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      font-size: .86rem;
+      text-align: center;
+    }
+
+    .print-button {
+      display: inline-block;
+      margin-top: 1.25rem;
+      padding: .65rem 1rem;
+      color: #fff;
+      background: var(--accent);
+      border: 0;
+      border-radius: 6px;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .print-button:hover { background: #104b46; }
+
+    @media (max-width: 700px) {
+      .page { width: min(100% - 1rem, 600px); margin: .5rem auto; }
+      .resume { border-radius: 10px; }
+      .content { grid-template-columns: 1fr; }
+      .sidebar { padding: 0; border: 0; }
+      .sidebar section + section { margin-top: 2.35rem; }
+    }
+
+    @media print {
+      @page { margin: 14mm; }
+      body { background: #fff; font-size: 10.5pt; }
+      .page { width: 100%; margin: 0; }
+      .resume { border: 0; border-radius: 0; box-shadow: none; }
+      .masthead { padding: 1.5rem 1.75rem; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .content { gap: 2rem; padding: 1.5rem 1.75rem; }
+      .resume-nav { display: none; }
+      .print-button { display: none; }
+      section, .entry { break-inside: avoid; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <article class="resume" aria-labelledby="resume-name">
+      <header class="masthead">
+        <nav class="resume-nav" aria-label="Page navigation">
+          <a href="scratch.html">Warriors fan page →</a>
+        </nav>
+        <p class="eyebrow">Résumé</p>
+        <h1 id="resume-name">Carson Crookston</h1>
+        <p class="headline">Brigham Young University · Pre-Business</p>
+        <p class="intro">BYU pre-business student and Evaluation Consultant at CW Global Health, with missionary service in England. Brings experience in research-based writing, presentation development, communication, and collaboration.</p>
+      </header>
+
+      <div class="content">
+        <div class="main-column">
+          <section aria-labelledby="education-heading">
+            <h2 id="education-heading">Education</h2>
+            <div class="entry">
+              <div class="entry-heading">
+                <h3>Brigham Young University</h3>
+                <span class="date">GPA: 3.96</span>
+              </div>
+              <p class="organization">Pre-Business · Intended major: Undecided · Provo, Utah</p>
+              <p>Academic work includes economics, writing, and rhetoric.</p>
+            </div>
+          </section>
+
+          <section aria-labelledby="experience-heading">
+            <h2 id="experience-heading">Experience</h2>
+            <div class="entry">
+              <div class="entry-heading">
+                <h3>Assistant to the President</h3>
+                <span class="date">2024–2026</span>
+              </div>
+              <p class="organization">England Birmingham Mission · The Church of Jesus Christ of Latter-day Saints</p>
+              <p>Served as Assistant to President James Parker.</p>
+            </div>
+            <div class="entry">
+              <div class="entry-heading">
+                <h3>Evaluation Consultant</h3>
+                <span class="date">2026–Present</span>
+              </div>
+              <p class="organization">CW Global Health</p>
+            </div>
+          </section>
+
+          <section aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Selected Academic Work</h2>
+            <div class="entry">
+              <div class="entry-heading"><h3>Research &amp; Writing Projects</h3></div>
+              <p>Produced research-based essays and presentations on economics, public policy, and communication.</p>
+            </div>
+          </section>
+        </div>
+
+        <aside class="sidebar" aria-label="Additional qualifications">
+          <section aria-labelledby="skills-heading">
+            <h2 id="skills-heading">Skills</h2>
+            <ul class="skill-list">
+              <li>Written communication</li>
+              <li>Research &amp; synthesis</li>
+              <li>Presentations</li>
+              <li>Collaboration</li>
+              <li>Adaptability</li>
+              <li>Time management</li>
+            </ul>
+            <p class="note">Add software, spreadsheet, language, or technical skills you can confidently demonstrate.</p>
+          </section>
+
+        </aside>
+      </div>
+
+      <footer class="footer">
+        <span>Carson Crookston · Résumé</span>
+        <br>
+        <button class="print-button" type="button" onclick="window.print()">Print résumé</button>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
